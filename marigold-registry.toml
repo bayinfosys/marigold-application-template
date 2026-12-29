@@ -1,0 +1,6 @@
+[registry]
+title = "My applications"
+description = "One sentence saying what this registry holds."
+
+[registry.urls]
+repository = "https://github.com/<owner>/<repository>"
